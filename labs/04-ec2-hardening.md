@@ -1,0 +1,5 @@
+# Lab 04: Linux EC2 Deployment & Hardening
+- **Launching Amazon Linux Inside lab03-vpc:** Connected t3.micro (Amazon Linux 2023) to lab03-public-subnet-1 with a firt boot user data script to bootstrap nginx.
+- **Security Groups vs NACLs:** Instance level stateful security groups contain allow-only inbound/outbound rules. Return traffic is automatically allowed (open inbound port 80). Subnet level stateless NACLs support allow/deny inbound and outbound rules. Being stateless, you must explicitly configure both rules (outbound ports 1024-65535).
+- **EC2 Hardening:** SSH port scoped to my IP, .pem key stored outside the repo with chmod 400. Attached Lab02-EC2-S3Reader-Role instead of static access keys.
+- **Cost Guardrails:** Stopping the instance leaves the EBS root volume billing, terminating leaves and elastic IP billing unless explicitly released. Instance terminated & elastic IP released.
