@@ -7,3 +7,4 @@ Hands-on AWS infrastructure labs, security configurations, and troubleshooting n
 | Lab | Topic | Key Focus | Notes |
 | :--- | :--- | :--- | :--- |
 | 01 | Account Lockdown & Cost Guardrails | MFA, AWS Project IAM model, Billing guardrails | [01-account-lockdown.md](labs/01-account-lockdown.md) |
+| 02 | IAM Fundamentals | Least-privilege JSON policy, EC2 Role, Trust vs. Permissions | [02-iam-fundamentals.md](labs/02-iam-fundamentals.md) |
