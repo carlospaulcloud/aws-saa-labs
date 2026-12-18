@@ -1,1 +1,9 @@
-# aws-saa-labs
+# AWS SAA-C03 Hands-On Labs
+
+Hands-on AWS infrastructure labs, security configurations, and troubleshooting notes built while preparing for the AWS Solutions Architect – Associate (SAA-C03) certification.
+
+## Lab Index
+
+| Lab | Topic | Key Focus | Notes |
+| :--- | :--- | :--- | :--- |
+| 01 | Account Lockdown & Cost Guardrails | MFA, AWS Project IAM model, Billing guardrails | [01-account-lockdown.md](labs/01-account-lockdown.md) |
