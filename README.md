@@ -11,4 +11,3 @@ Hands-on AWS infrastructure labs, security configurations, and troubleshooting n
 | 03 | Custom VPC Networking | CIDR blocks, public/private subnets, IGW, Route Tables, NAT architecture | [03-custom-vpc.md](labs/03-custom-vpc.md) |
 | 04 | EC2 Deployment & Hardening | Amazon Linux 2023, Security Groups vs. NACLs, User Data, IAM Instance Profile, SSH hygiene | [04-ec2-hardening.md](labs/04-ec2-hardening.md) |
 | 05 | High-Availability Web Tier | Multi-AZ ALB, Target Group, Launch Template, Auto Scaling Group, SG chaining, ELB health checks | [05-ha-web-tier.md](labs/05-ha-web-tier.md) |
-| 05 | How Much I Love Niko | Narlos vs the World | [05-ha-web-tier.md](labs/05-ha-web-tier.md) |
