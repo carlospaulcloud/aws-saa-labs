@@ -12,3 +12,4 @@ Hands-on AWS infrastructure labs, security configurations, and troubleshooting n
 | 04 | EC2 Deployment & Hardening | Amazon Linux 2023, Security Groups vs. NACLs, User Data, IAM Instance Profile, SSH hygiene | [04-ec2-hardening.md](labs/04-ec2-hardening.md) |
 | 05 | High-Availability Web Tier | Multi-AZ ALB, Target Group, Launch Template, Auto Scaling Group, SG chaining, ELB health checks | [05-ha-web-tier.md](labs/05-ha-web-tier.md) |
 | 06 | S3 Storage & Security | Private S3 bucket, Block Public Access, Versioning & Delete Markers, HTTPS-only JSON Bucket Policy, Lifecycle rules | [06-s3-storage-security.md](labs/06-s3-storage-security.md) |
+| 07 | Managed Storage & Databases | EBS (gp3/XFS/Snapshots), private RDS MySQL + SG chaining, DynamoDB + EC2 IAM Role CLI | [07-managed-storage-databases.md](labs/07-managed-storage-databases.md) |
