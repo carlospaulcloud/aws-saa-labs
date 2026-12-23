@@ -13,3 +13,4 @@ Hands-on AWS infrastructure labs, security configurations, and troubleshooting n
 | 05 | High-Availability Web Tier | Multi-AZ ALB, Target Group, Launch Template, Auto Scaling Group, SG chaining, ELB health checks | [05-ha-web-tier.md](labs/05-ha-web-tier.md) |
 | 06 | S3 Storage & Security | Private S3 bucket, Block Public Access, Versioning & Delete Markers, HTTPS-only JSON Bucket Policy, Lifecycle rules | [06-s3-storage-security.md](labs/06-s3-storage-security.md) |
 | 07 | Managed Storage & Databases | EBS (gp3/XFS/Snapshots), private RDS MySQL + SG chaining, DynamoDB + EC2 IAM Role CLI | [07-managed-storage-databases.md](labs/07-managed-storage-databases.md) |
+| 08 | Decoupled & Monitored Architectures | SQS Standard queue, Python 3.12 Lambda + IAM Execution Role, CloudWatch Logs/Alarms, SNS email alerts | [08-decoupled-monitored-architecture.md](labs/08-decoupled-monitored-architecture.md) |
